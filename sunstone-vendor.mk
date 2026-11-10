@@ -219,7 +219,6 @@ PRODUCT_COPY_FILES += \
     vendor/amazon/sunstone/proprietary/vendor/etc/public.libraries.txt:$(TARGET_COPY_OUT_VENDOR)/etc/public.libraries.txt \
     vendor/amazon/sunstone/proprietary/vendor/etc/seccomp_policy/mediacodec.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/mediacodec.policy \
     vendor/amazon/sunstone/proprietary/vendor/etc/wifi/p2p_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/p2p_supplicant_overlay.conf \
-    vendor/amazon/sunstone/proprietary/vendor/etc/wifi/wpa_supplicant.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/wpa_supplicant.conf \
     vendor/amazon/sunstone/proprietary/vendor/etc/wifi/wpa_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/wpa_supplicant_overlay.conf \
     vendor/amazon/sunstone/proprietary/vendor/firmware/BT_RAM_CODE_MT7902_1_1_hdr.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/BT_RAM_CODE_MT7902_1_1_hdr.bin \
     vendor/amazon/sunstone/proprietary/vendor/firmware/EEPROM_MT7902_1.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/EEPROM_MT7902_1.bin \
@@ -936,7 +935,6 @@ PRODUCT_PACKAGES += \
     libsoft_attestation_cert-v30 \
     libstereoinfoaccessor_vsdof \
     libvpu5 \
-    libwifi-hal-mtk \
     mtk000_mipi_raw_IdxMgr \
     sc800_front_suntxd_mipi_raw_IdxMgr \
     sc800_front_suntxd_mipi_raw_tuning \
