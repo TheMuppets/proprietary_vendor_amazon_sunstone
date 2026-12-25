@@ -592,8 +592,7 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.pq@2.5 \
     android.hardware.audio.common-util-v30 \
     android.hardware.audio.common@6.0-util-v30 \
-    audio.primary.mt8188 \
-    fireos.hardware.audio@6.0-impl \
+    audio.primary_amazon.mt8188 \
     fireos.hardware.audiosignalprocessor@1.0-impl \
     fireos.hardware.audiosignalprocessor@1.1-impl \
     libHEVCdec_sa.ca7.android \

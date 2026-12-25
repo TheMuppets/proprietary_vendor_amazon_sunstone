@@ -1813,7 +1813,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "audio.primary.mt8188",
+    name: "audio.primary_amazon.mt8188",
     owner: "amazon",
     strip: {
         none: true,
@@ -1821,7 +1821,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/hw/audio.primary.mt8188.so",
+                "proprietary/vendor/lib/hw/audio.primary_amazon.mt8188.so",
             ],
             shared_libs: [
                 "libhidlbase",
@@ -1841,44 +1841,6 @@ cc_prebuilt_library_shared {
                 "libdrm",
                 "libasp",
                 "fireos.hardware.audiosignalprocessor@1.1",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "32",
-    relative_install_path: "hw",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "fireos.hardware.audio@6.0-impl",
-    owner: "amazon",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/hw/fireos.hardware.audio@6.0-impl.so",
-            ],
-            shared_libs: [
-                "libbase",
-                "libcutils",
-                "libfmq",
-                "libhardware",
-                "libhidlbase",
-                "liblog",
-                "libmedia_helper-v30",
-                "libutils-v32",
-                "android.hardware.audio.common-util-v30",
-                "fireos.hardware.audio@6.0",
-                "android.hardware.audio@6.0",
-                "android.hardware.audio.common@6.0",
-                "android.hardware.audio.common@6.0-util-v30",
                 "libc++",
                 "libc",
                 "libm",
